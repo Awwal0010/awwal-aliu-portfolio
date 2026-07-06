@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<Layout
+  title="Awwal Aliu"
+  description="[PLACEHOLDER] Portfolio of Awwal Aliu — builder, creator, and newsletter author. Replace with your actual bio summary."
+>
+  <Header />
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="section-padding border-b border-black/10">
+      <div class="mx-auto max-w-content">
+        <p class="mb-4 font-heading text-sm font-bold uppercase tracking-widest text-accent">
+          [PLACEHOLDER] Welcome
+        </p>
+        <h1 class="text-4xl leading-none text-black md:text-6xl lg:text-7xl">
+          Awwal Aliu
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-black/70 md:text-xl">
+          [PLACEHOLDER] A short subtitle introducing who you are and what you do.
+          Replace this with your real positioning statement — e.g. developer,
+          designer, writer, or founder.
+        </p>
+
+        <div class="mt-12">
+          <NewsletterForm
+            heading="[PLACEHOLDER] Get Weekly Insights"
+            description="[PLACEHOLDER] Join thousands of readers. Replace with your actual newsletter value proposition."
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Short Introduction -->
+    <section class="section-padding">
+      <div class="mx-auto max-w-content">
+        <h2 class="text-2xl text-black md:text-3xl">About Me</h2>
+        <p class="mt-6 max-w-prose text-base leading-relaxed text-black/70 md:text-lg">
+          [PLACEHOLDER] This is a brief introduction paragraph. Share a snapshot of
+          your background, what you're passionate about, and what visitors can expect
+          from your work. Keep it concise and compelling.
+        </p>
+        <a href="/projects" class="btn-primary mt-8">
+          View Projects
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

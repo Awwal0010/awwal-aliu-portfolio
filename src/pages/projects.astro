@@ -1,0 +1,113 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const projects = [
+  {
+    title: '[PLACEHOLDER] Project Alpha',
+    description:
+      '[PLACEHOLDER] A short description of this project. Explain what it does, the problem it solves, and your role in building it.',
+    image: '/images/project-1.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Alpha',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+  {
+    title: '[PLACEHOLDER] Project Beta',
+    description:
+      '[PLACEHOLDER] A short description of this project. Highlight technologies used, outcomes achieved, or lessons learned.',
+    image: '/images/project-2.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Beta',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+  {
+    title: '[PLACEHOLDER] Project Gamma',
+    description:
+      '[PLACEHOLDER] A short description of this project. Share what makes it unique and why you are proud of it.',
+    image: '/images/project-3.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Gamma',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+  {
+    title: '[PLACEHOLDER] Project Delta',
+    description:
+      '[PLACEHOLDER] A short description of this project. Mention collaborators, timeline, or notable metrics if applicable.',
+    image: '/images/project-4.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Delta',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+  {
+    title: '[PLACEHOLDER] Project Epsilon',
+    description:
+      '[PLACEHOLDER] A short description of this project. Describe the challenge, your approach, and the final result.',
+    image: '/images/project-5.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Epsilon',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+  {
+    title: '[PLACEHOLDER] Project Zeta',
+    description:
+      '[PLACEHOLDER] A short description of this project. Include a call-to-action or link to live demo when ready.',
+    image: '/images/project-6.svg',
+    imageAlt: '[PLACEHOLDER] Screenshot of Project Zeta',
+    link: '#',
+    linkLabel: 'View Project',
+  },
+];
+---
+
+<Layout
+  title="Projects"
+  description="[PLACEHOLDER] Explore Awwal Aliu's portfolio of projects. Replace with a summary of your work and specialties."
+>
+  <Header />
+
+  <main id="main-content">
+    <section class="section-padding border-b border-black/10">
+      <div class="mx-auto max-w-content">
+        <h1 class="text-4xl text-black md:text-5xl lg:text-6xl">Projects</h1>
+        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-black/70">
+          [PLACEHOLDER] A curated selection of work. Replace these placeholder
+          projects with your real portfolio pieces.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-padding border-b border-black/10">
+      <div class="mx-auto max-w-content">
+        <div class="grid gap-8 md:grid-cols-2">
+          {
+            projects.map((project) => (
+              <ProjectCard
+                title={project.title}
+                description={project.description}
+                image={project.image}
+                imageAlt={project.imageAlt}
+                link={project.link}
+                linkLabel={project.linkLabel}
+              />
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="mx-auto max-w-content">
+        <NewsletterForm
+          heading="[PLACEHOLDER] Stay Updated on New Projects"
+          description="[PLACEHOLDER] Subscribe to hear about new launches, case studies, and behind-the-scenes updates."
+        />
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E10600;
+  --font-heading: 'Khand', sans-serif;
+  --font-body: 'Switzer', sans-serif;
+  --max-width-content: 960px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-black antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    @apply font-bold uppercase tracking-wide;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: white;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2;
+    outline-color: var(--color-accent);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 text-sm font-bold uppercase tracking-wider text-white transition-colors;
+    font-family: var(--font-heading);
+    background-color: var(--color-accent);
+  }
+
+  .btn-primary:hover {
+    @apply bg-black;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center border-2 border-black px-6 py-3 text-sm font-bold uppercase tracking-wider text-black transition-colors;
+    font-family: var(--font-heading);
+  }
+
+  .btn-outline:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .link-accent {
+    color: var(--color-accent);
+    @apply underline-offset-4 transition-colors hover:underline;
+  }
+
+  .section-padding {
+    @apply px-6 py-16 md:px-8 md:py-24;
+  }
+
+  .max-w-content {
+    max-width: var(--max-width-content);
+  }
+
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .text-accent {
+    color: var(--color-accent);
+  }
+
+  .bg-accent {
+    background-color: var(--color-accent);
+  }
+
+  .border-accent {
+    border-color: var(--color-accent);
+  }
+
+  .hover\:border-accent:hover {
+    border-color: var(--color-accent);
+  }
+
+  .hover\:text-accent:hover {
+    color: var(--color-accent);
+  }
+
+  .group:hover .group-hover\:scale-\[1\.02\] {
+    transform: scale(1.02);
+  }
+}
